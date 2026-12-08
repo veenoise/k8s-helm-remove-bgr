@@ -161,7 +161,7 @@ tolerations: []
 affinity: {}
 
 configMap:
-  BACKEND_URL: "http://k8s-helm-remove-bgr-api.remove-bgr-api.svc.cluster.local:8080"
+  backend_url: "http://k8s-helm-remove-bgr-api.remove-bgr-api.svc.cluster.local:8080"
 
 envFrom:
   enabled: true
