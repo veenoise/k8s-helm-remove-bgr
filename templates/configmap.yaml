@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ include "k8s-helm-remove-bgr.fullname" . }}
+data:
+  BACKEND_URL: {{ .Values.configMap.backend_url }}
+
