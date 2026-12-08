@@ -47,7 +47,7 @@ spec:
           {{- if .Values.envFrom.enabled }}    
           envFrom:
             - configMapRef:
-              name: {{ include "k8s-helm-remove-bgr.fullname" . }}
+                name: {{ include "k8s-helm-remove-bgr.fullname" . }}
           {{- end }}
           {{- with .Values.livenessProbe }}
           livenessProbe:
