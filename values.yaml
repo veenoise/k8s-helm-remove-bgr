@@ -85,7 +85,7 @@ httpRoute:
   parentRefs:
   - name: traefik-gateway
     sectionName: web
-    # namespace: default
+    namespace: kube-system
   # Hostnames matching HTTP header.
   hostnames:
   - remove-bgr.local
